@@ -1,24 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj": {}
+    "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj": {}
   },
   "projects": {
-    "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj": {
+    "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj",
+        "projectUniqueName": "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj",
         "projectName": "NotificationsConsumer",
-        "projectPath": "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj",
-        "packagesPath": "C:\\Users\\peter\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\obj\\",
+        "projectPath": "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\NotificationsConsumer.csproj",
+        "packagesPath": "C:\\Users\\labuser\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NotificationsConsumer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NuGet.Config",
-          "C:\\Users\\peter\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NuGet.Config",
+          "C:\\Users\\labuser\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -27,7 +27,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -35,8 +34,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj": {
-                "projectPath": "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj"
+              "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj": {
+                "projectPath": "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj"
               }
             }
           }
@@ -51,7 +50,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -87,7 +86,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -365,21 +364,21 @@
         }
       }
     },
-    "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj": {
+    "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj",
+        "projectUniqueName": "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj",
         "projectName": "SharedContracts",
-        "projectPath": "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj",
-        "packagesPath": "C:\\Users\\peter\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\obj\\",
+        "projectPath": "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\SharedContracts.csproj",
+        "packagesPath": "C:\\Users\\labuser\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\SharedContracts\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\peter\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NuGet.Config",
-          "C:\\Users\\peter\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\labuser\\source\\repos\\CenfotecPeter\\TechCommerceCR\\NuGet.Config",
+          "C:\\Users\\labuser\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -388,7 +387,6 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -408,7 +406,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.400"
+        "SdkAnalysisLevel": "11.0.100"
       },
       "frameworks": {
         "net10.0": {
@@ -430,7 +428,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
