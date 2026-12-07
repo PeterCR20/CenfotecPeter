@@ -1,0 +1,13 @@
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\bin\Debug\net10.0\SharedContracts.deps.json
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\bin\Debug\net10.0\SharedContracts.dll
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\bin\Debug\net10.0\SharedContracts.pdb
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedContracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedContracts.AssemblyInfoInputs.cache
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedContracts.AssemblyInfo.cs
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedContracts.csproj.CoreCompileInputs.cache
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedContracts.sourcelink.json
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedContracts.dll
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\refint\SharedContracts.dll
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedContracts.pdb
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\ref\SharedContracts.dll
+C:\Users\peter\source\repos\CenfotecPeter\TechCommerceCR\SharedContracts\obj\Debug\net10.0\SharedCo.0449E06D.Up2Date
